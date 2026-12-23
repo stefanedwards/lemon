@@ -98,11 +98,6 @@ GeomSideRange <- ggplot2::ggproto('GeomSideRange',
                                   `_inherit`=ggplot2::Geom,
                                   required_aes = c("x", "y"),
                                   non_missing_aes = c("size", "linetype", "colour"),
-                                  default_aes = aes(
-                                    shape = 19, colour = "black", size = 1.5, fill=NA,
-                                    alpha = NA, stroke = 0.5,
-                                    linetype = 1
-                                  ),
 
   draw_panel = function(data, panel_params, coord, arrow = NULL, distance = 1,
                         start = NA, end = NA,
